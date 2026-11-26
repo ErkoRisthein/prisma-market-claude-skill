@@ -1,0 +1,92 @@
+{
+  "id": "000000000000917431",
+  "shopCode": "T032",
+  "title": "Kodujuust ALMA 5%,380g",
+  "inFavorites": false,
+  "images": [
+    "https://cdn.barbora.ee/products/3a448a0d-49a7-4d9c-b64d-3161ba7df4d0_m.png"
+  ],
+  "imagesOriginal": [
+    "https://cdn.barbora.ee/products/3a448a0d-49a7-4d9c-b64d-3161ba7df4d0.png"
+  ],
+  "url": "kodujuust-alma-5-proc-380-g",
+  "categoryPathUrl": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud",
+  "categoryShortId": "2KA9",
+  "categoryId": "00000000-0000-0000-0000-000000000000",
+  "price": 1.85,
+  "promotion": null,
+  "container": null,
+  "expirationDays": null,
+  "productAttributes": [
+    "yellowStar"
+  ],
+  "comparativeUnit": {
+    "type": "kg",
+    "price": 4.87,
+    "priceNet": 4.87,
+    "showNetPrice": true
+  },
+  "unit": {
+    "type": "units",
+    "min": 1.0,
+    "max": 10.0,
+    "step": 1.0,
+    "initialValue": 1.0
+  },
+  "pickingAction": null,
+  "status": "active",
+  "ageLimitation": null,
+  "isAlcohol": false,
+  "inventoryType": "regular",
+  "description": "Alma rasvatu kodujuust sobib h&#228;sti tervisliku eluviisi j&#228;rgijatele, kuna see sisaldab vaid 0,1% rasva. Valgurikas kodujuust on ideaalne hommikus&#246;&#246;k, kuid see sobib suurep&#228;raselt kasutamiseks ka salatites, k&#252;lmades kastmetes, vormiroogades, erinevates k&#252;psetistes ja mujalgi.",
+  "alcoholConcentration": null,
+  "allergens": null,
+  "foodAdditives": null,
+  "ingredients": "KODUJUUST, R&#213;&#213;SK KOOR, sool",
+  "nutrients": {
+    "calories": {
+      "value": 105.0,
+      "gdaPercent": 5.2
+    },
+    "protein": {
+      "value": 12.5,
+      "gdaPercent": 25.0
+    },
+    "carbohydrates": {
+      "value": 2.6,
+      "gdaPercent": 1.0
+    },
+    "sugar": {
+      "value": 2.6,
+      "gdaPercent": 2.9
+    },
+    "fat": {
+      "value": 5.0,
+      "gdaPercent": 7.1
+    },
+    "salt": {
+      "value": 1.0,
+      "gdaPercent": 41.7
+    },
+    "saturatedFat": {
+      "value": 3.3,
+      "gdaPercent": 16.5
+    },
+    "kj": {
+      "value": 448.0,
+      "gdaPercent": 5.2
+    }
+  },
+  "storageConditions": "Säilitamine temperatuuril +2…+6C.",
+  "instructionsForUse": null,
+  "package": null,
+  "manufacturer": null,
+  "madeInEuropeanUnion": false,
+  "madeInHomeCountry": false,
+  "countryOfOrigin": "Eesti",
+  "netAmount": 380.0,
+  "brand": "ALMA",
+  "supplierContacts": "Valio Eesti AS",
+  "extraInfo": null,
+  "popupText": null
+}

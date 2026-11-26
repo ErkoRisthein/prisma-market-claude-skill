@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"url\":\"https://barbora.ee/cart?aiCart=917431:1\",\"note\":\"The link opens a basket preview at Barbora. Nothing is added to the cart or ordered. Search prices and stock are for Barbora's default shop; the preview shows them for the user's own delivery address, so they can differ.\"}"
+      }
+    ],
+    "structuredContent": {
+      "url": "https://barbora.ee/cart?aiCart=917431:1",
+      "note": "The link opens a basket preview at Barbora. Nothing is added to the cart or ordered. Search prices and stock are for Barbora's default shop; the preview shows them for the user's own delivery address, so they can differ."
+    },
+    "isError": false
+  }
+}

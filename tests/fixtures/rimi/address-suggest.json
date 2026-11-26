@@ -1,0 +1,17 @@
+{
+ "_fixture_note": "GET /epood/ee/checkout/delivery/home/suggest?query=Viru%20v%C3%A4ljak%204 (public landmark address) as guest",
+ "response": [
+  {
+   "longitude": 24.755252,
+   "latitude": 59.436199,
+   "name": "Viru väljak 4, Kesklinna linnaosa, Tallinn, Harju maakond, Eesti",
+   "magic_key": "31a696556ebf7c9b05d489d8d81cf142"
+  },
+  {
+   "longitude": 27.184883,
+   "latitude": 59.353505,
+   "name": "Väljaku tänav 4, Kohtla-Nõmme alev, Jõhvi vald, Ida-Viru maakond, Eesti",
+   "magic_key": "d0d584ba2952dfcc55a4bc80fe6bbc4e"
+  }
+ ]
+}

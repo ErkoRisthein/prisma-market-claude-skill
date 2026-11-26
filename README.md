@@ -1,69 +1,60 @@
+# ee-groceries
 
-# Prisma Market
+Grocery shopping at Estonian online stores — **Selver**, **Barbora** and **Rimi** — from Claude Code.
+It talks to the stores' own web APIs directly (no clicking through a browser), so searches take a
+fraction of a second and come with nutrition, ingredients, unit prices and pictures.
 
-Shop for groceries at [Prisma Market](https://www.prismamarket.ee) via Claude Code.
+> Prisma closed its e-shop on 1 Aug 2026; the original Prisma plugin lives on in git history (tag `v2.4.0`).
 
 ## Install
 
 ```
 /plugin marketplace add ErkoRisthein/prisma-market-claude-skill
-/plugin install prisma-market
+/plugin install ee-groceries
 ```
 
-## Setup
+Needs [`uv`](https://docs.astral.sh/uv/) (`brew install uv`) and, for logging in, the
+[Playwright plugin](https://github.com/anthropics/claude-plugins-official)
+(`/plugin install playwright@claude-plugins-official`).
 
-Copy [`.env.example`](.env.example) to `.env` in your project root and fill in your values:
+Copy [`.env.example`](.env.example) to `.env` in your project and fill in delivery details.
 
-```bash
-cp .env.example .env
-```
+## What it can do
 
-See `.env.example` for all available variables (store, authentication, delivery details).
+| | Selver | Barbora | Rimi |
+|---|---|---|---|
+| Search, sort by price / unit price | ✓ | ✓ | ✓ |
+| Nutrition, ingredients, origin | ✓ (also EAN) | ✓ | ✓ |
+| Pictures | ✓ | ✓ | ✓ |
+| Categories, pickup points | ✓ | categories | ✓ |
+| Cart with per-item substitution | ✓ (no login needed) | ✓ (priced locally until login) | ✓ (no login needed) |
+| Compare a list across stores | ✓ | ✓ | ✓ |
+| Delivery slots + reservation | ✓ (courier or pickup) | ✓ | ✓ (home or pickup) |
+| Order | API up to payment | fully API (card on delivery) or checkout | API up to payment |
+| Favorites | ✓ | ✓ | ✓ |
+| Order history | ✓ | ✓ | – |
+
+Logging in happens once per store in a browser (Smart-ID / password; you type it yourself), then the
+session is reused over plain HTTP.
 
 ## Usage
 
-> /prisma I need milk, eggs, and black bread
+> /groceries plan this week's shop for a family of four, cheapest store, high protein
 
-> /prisma It's Estonian Independence Day on Feb 24 and I'm having 6 friends over for dinner. Get me everything I need for a traditional Estonian meal.
+> /groceries compare milk, eggs, black bread and cucumbers in all three stores
 
-> /prisma Find me ingredients for a proper carbonara for 4 people
+> /groceries what's the cheapest Greek yogurt per kilo at Barbora?
 
-> /prisma I'm doing a week of meal prep — buy chicken, rice, broccoli, eggs, and oatmeal. Enough for 5 days, 2 meals a day.
+> /groceries order my Selver favorites again for Saturday morning
 
-> /prisma What's the cheapest milk per liter right now?
+## Development
 
-> /prisma I'm starting keto — stock me up for a week. High fat, under 20g carbs per day.
-
-> /prisma I'm lactose intolerant. Find me lactose-free alternatives for milk, yogurt, and cheese.
-
-> /prisma I have 20 euros. Fill my cart with as much protein as possible — best price per kilo.
-
-> /prisma Compare all the cheddar cheeses and pick the best value per kilo.
-
-## Requirements
-
-- [Playwright plugin](https://github.com/anthropics/claude-plugins-official) — needed for cart population and authentication
-  ```
-  /plugin install playwright@claude-plugins-official
-  ```
-
-## Permissions
-
-Add the following to your project's `.claude/settings.json` so Claude can run the scripts and browser automation without prompting:
-
-```json
-{
-  "permissions": {
-    "allow": [
-      "Bash(*prisma-*.sh*)",
-      "mcp__plugin_playwright_playwright__browser_run_code",
-      "mcp__plugin_playwright_playwright__browser_navigate",
-      "mcp__plugin_playwright_playwright__browser_snapshot",
-      "mcp__plugin_playwright_playwright__browser_click",
-      "mcp__plugin_playwright_playwright__browser_type",
-      "mcp__plugin_playwright_playwright__browser_fill_form",
-      "mcp__plugin_playwright_playwright__browser_take_screenshot"
-    ]
-  }
-}
+```bash
+uv run python -m unittest discover -s tests -t .     # unit tests against recorded store responses
+ee-groceries/skills/groceries/scripts/groceries search piim -s all
+GROCER_DEBUG=1 ...                                   # log every HTTP request to stderr
 ```
+
+Code: `ee-groceries/skills/groceries/scripts/grocer/` — `stores/base.py` is the store interface;
+adding a shop means one `stores/<id>.py` (plus a parser module if the shop only serves HTML, like
+`stores/rimi_html.py`) and a line in `stores/__init__.py`. API notes per store: `docs/api/`.

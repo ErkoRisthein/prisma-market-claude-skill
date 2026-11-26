@@ -1,0 +1,18 @@
+{
+ "id": "00000000-0000-0000-0000-000000000001",
+ "isEnabled": true,
+ "isFirstTimePurchase": true,
+ "name": "Jaan",
+ "surname": "Tamm",
+ "email": "jaan@example.com",
+ "phone": "+37255512345",
+ "isCompany": false,
+ "shopCode": "T032",
+ "orderCount": 0,
+ "paidOrderCount": 0,
+ "loyaltyCardNumber": null,
+ "substitutesAllowed": true,
+ "agreedToReceiveGifts": false,
+ "selectedLanguage": "et",
+ "passwordChangeRequired": false
+}

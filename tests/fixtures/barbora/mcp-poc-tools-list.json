@@ -1,0 +1,81 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "tools": [
+      {
+        "name": "search_products",
+        "title": "Search Barbora products",
+        "description": "Use this when the user wants to find groceries at the Barbora online shop. Takes several search phrases at once (Lithuanian works best) and returns the top matches for each with product id, title, price in EUR, unit and stock status.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "queries": {
+              "type": "array",
+              "description": "One search phrase per wanted product, e.g. [\"pienas 2,5%\", \"bananai\"].",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "minItems": 1,
+              "maxItems": 20
+            }
+          },
+          "required": [
+            "queries"
+          ],
+          "additionalProperties": false
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "openWorldHint": false
+        }
+      },
+      {
+        "name": "create_cart_link",
+        "title": "Create a Barbora basket link",
+        "description": "Use this when the user has chosen products from search_products and wants to open the basket at Barbora. Returns one link the user opens in a browser to review the basket. It does not place an order or change the cart.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "items": {
+              "type": "array",
+              "description": "Products to put in the basket.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "description": "Product id exactly as returned by search_products."
+                  },
+                  "quantity": {
+                    "type": "number",
+                    "description": "Amount in the product unit; follow the unit step and limits from search_products."
+                  }
+                },
+                "required": [
+                  "id",
+                  "quantity"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 50
+            }
+          },
+          "required": [
+            "items"
+          ],
+          "additionalProperties": false
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "openWorldHint": false
+        }
+      }
+    ]
+  }
+}

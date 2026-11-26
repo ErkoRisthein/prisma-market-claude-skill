@@ -1,0 +1,56 @@
+{
+ "types": [
+  {
+   "type": "BANK",
+   "providers": [
+    {
+     "provider": "EVERYPAY",
+     "methods": [
+      "EEUHEE2X",
+      "HABAEE2X",
+      "RIKOEE22",
+      "PARXEE22"
+     ]
+    },
+    {
+     "provider": "NEOPAY",
+     "methods": [
+      "LHVBEE22",
+      "EKRDEE22",
+      "BIGKEE2B"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "CARD",
+   "providers": [
+    {
+     "provider": "EVERYPAY",
+     "methods": [
+      "scheme",
+      "googlepay",
+      "applepay"
+     ]
+    },
+    {
+     "provider": "BARBORA",
+     "methods": [
+      "cardOnDelivery"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "PROFORMA",
+   "providers": [
+    {
+     "provider": "BARBORA",
+     "methods": [
+      "notSelectedYet"
+     ]
+    }
+   ]
+  }
+ ]
+}

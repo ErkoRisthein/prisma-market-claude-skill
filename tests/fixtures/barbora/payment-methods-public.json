@@ -1,0 +1,380 @@
+{
+  "types": [
+    {
+      "type": "BANK",
+      "providers": [
+        {
+          "provider": "EVERYPAY",
+          "methods": [
+            "EEUHEE2X",
+            "HABAEE2X",
+            "RIKOEE22",
+            "PARXEE22",
+            "REVOEE21"
+          ]
+        },
+        {
+          "provider": "NEOPAY",
+          "methods": [
+            "LHVBEE22",
+            "EKRDEE22",
+            "BIGKEE2B"
+          ]
+        }
+      ]
+    }
+  ],
+  "rawResponses": {
+    "ADYEN": {
+      "paymentMethods": [
+        {
+          "brands": [
+            "mc",
+            "visa"
+          ],
+          "configuration": {
+            "merchantId": "000000000205610",
+            "merchantName": "SUPERSA OÜ"
+          },
+          "name": "Apple Pay",
+          "type": "applepay"
+        },
+        {
+          "brands": [
+            "mc",
+            "visa"
+          ],
+          "name": "Cards",
+          "type": "scheme"
+        },
+        {
+          "brands": [
+            "mc",
+            "visa"
+          ],
+          "configuration": {
+            "merchantId": "BCR2DN4TYCLJXN2T",
+            "gatewayMerchantId": "Barbora_EE"
+          },
+          "name": "Google Pay",
+          "type": "googlepay"
+        }
+      ]
+    },
+    "NEOPAY": {
+      "code": "EE",
+      "name": "Estonia",
+      "currency": "EUR",
+      "defaultLanguage": "ET",
+      "languages": [
+        "ET",
+        "EN",
+        "RU"
+      ],
+      "aspsps": [
+        {
+          "name": "Swedbank",
+          "bic": "HABAEE2X",
+          "currencies": [
+            "EUR"
+          ],
+          "services": [
+            "pisp",
+            "ocp",
+            "aisp",
+            "aisp+",
+            "rpas",
+            "pcsp",
+            "bulk",
+            "pcov"
+          ],
+          "logo": "https://assets.neopay.lt/images/logos/aspsp/687a70821bf63796056831.svg",
+          "isOperating": true
+        },
+        {
+          "name": "SEB",
+          "bic": "EEUHEE2X",
+          "currencies": [
+            "EUR"
+          ],
+          "services": [
+            "pisp",
+            "ocp",
+            "aisp",
+            "aisp+",
+            "rpas",
+            "pcsp",
+            "bulk",
+            "pcov"
+          ],
+          "logo": "https://assets.neopay.lt/images/logos/aspsp/69fc1c5d43d81608161968.svg",
+          "isOperating": true
+        },
+        {
+          "name": "LHV",
+          "bic": "LHVBEE22",
+          "currencies": [
+            "EUR"
+          ],
+          "services": [
+            "pisp",
+            "ocp",
+            "aisp",
+            "aisp+",
+            "pcsp",
+            "pcov"
+          ],
+          "logo": "https://assets.neopay.lt/images/logos/aspsp/68843fdcade85710863425.svg",
+          "isOperating": true
+        },
+        {
+          "name": "Coop Pank",
+          "bic": "EKRDEE22",
+          "currencies": [
+            "EUR"
+          ],
+          "services": [
+            "pisp",
+            "aisp",
+            "aisp+",
+            "pcov"
+          ],
+          "logo": "https://assets.neopay.lt/images/logos/aspsp/6884411d5d21e365013538.svg",
+          "isOperating": true
+        },
+        {
+          "name": "Luminor",
+          "bic": "RIKOEE22",
+          "currencies": [
+            "EUR"
+          ],
+          "services": [
+            "pisp",
+            "ocp",
+            "aisp",
+            "aisp+",
+            "rpas",
+            "pcsp",
+            "pcov"
+          ],
+          "logo": "https://assets.neopay.lt/images/logos/aspsp/68843137139ec062905096.svg",
+          "isOperating": true
+        },
+        {
+          "name": "Citadele",
+          "bic": "PARXEE22",
+          "currencies": [
+            "EUR"
+          ],
+          "services": [
+            "pisp",
+            "aisp",
+            "aisp+",
+            "bulk",
+            "pcov"
+          ],
+          "logo": "https://assets.neopay.lt/images/logos/aspsp/68843047491e9778693520.svg",
+          "isOperating": true
+        },
+        {
+          "name": "Bigbank",
+          "bic": "BIGKEE2B",
+          "currencies": [
+            "EUR"
+          ],
+          "services": [
+            "pisp",
+            "aisp",
+            "aisp+",
+            "pcov"
+          ],
+          "logo": "https://assets.neopay.lt/images/logos/aspsp/68af15875449d771965109.svg",
+          "isOperating": true
+        },
+        {
+          "name": "NEO Finance",
+          "bic": "UANFEE21",
+          "currencies": [
+            "EUR"
+          ],
+          "services": [
+            "pisp",
+            "aisp",
+            "aisp+"
+          ],
+          "logo": "https://assets.neopay.lt/images/logos/aspsp/6a58de53811b3295486147.svg",
+          "isOperating": true
+        },
+        {
+          "name": "bunq",
+          "bic": "BUNQEE2A",
+          "currencies": [
+            "EUR"
+          ],
+          "services": [
+            "pisp",
+            "aisp",
+            "aisp+"
+          ],
+          "logo": "https://assets.neopay.lt/images/logos/aspsp/68af18e8165b1708635992.svg",
+          "isOperating": true
+        },
+        {
+          "name": "Trade Republic",
+          "bic": "TRBKEEBB",
+          "currencies": [
+            "EUR"
+          ],
+          "services": [
+            "pisp",
+            "aisp",
+            "aisp+",
+            "pcov"
+          ],
+          "logo": "https://assets.neopay.lt/images/logos/aspsp/6a59ca664f678403598485.svg",
+          "isOperating": true
+        },
+        {
+          "name": "myTU",
+          "bic": "UATUEE22",
+          "currencies": [
+            "EUR"
+          ],
+          "services": [
+            "pisp",
+            "aisp",
+            "aisp+"
+          ],
+          "logo": "https://assets.neopay.lt/images/logos/aspsp/6ab0e8a315556999074125.svg",
+          "isOperating": true
+        },
+        {
+          "name": "Bankera",
+          "bic": "UAPEEE22",
+          "currencies": [
+            "EUR"
+          ],
+          "services": [
+            "pisp",
+            "aisp",
+            "aisp+",
+            "pcov"
+          ],
+          "logo": "https://assets.neopay.lt/images/logos/aspsp/6ac3885615bac450581049.svg",
+          "isOperating": true
+        }
+      ],
+      "rules": {
+        "ET": "Teenust pakub NEO Finance, AB. Teenust kasutades kinnitan, et olen lugenud ja nõustun <a class=\"link-underline\" href=\"https://www.neopay.online/legal/terms-of-service\" target=\"_blank\">Avatud pangandusteenuse osutamise reeglite</a> ja <a class=\"link-underline\" href=\"https://www.neopay.online/legal/privacy-policy\" target=\"_blank\">Privaatsuspoliitikaga</a>.",
+        "EN": "The service is provided by NEO Finance, AB. By using the service, I confirm that I have read and agree to the <a class=\"link-underline\" href=\"https://www.neopay.online/legal/terms-of-service\" target=\"_blank\">Open Banking Service Provision Rules</a> and <a class=\"link-underline\" href=\"https://www.neopay.online/legal/privacy-policy\" target=\"_blank\">Privacy Policy</a>.",
+        "RU": "Сервис предоставляется компанией NEO Finance, AB. Пользуясь сервисом, я подтверждаю, что ознакомился и согласен с <a class=\"link-underline\" href=\"https://www.neopay.online/legal/terms-of-service\" target=\"_blank\">Правилами предоставления услуг открытого банковского обслуживания</a> и <a class=\"link-underline\" href=\"https://www.neopay.online/legal/privacy-policy\" target=\"_blank\">Политикой конфиденциальности</a>."
+      }
+    },
+    "EVERYPAY": {
+      "payment_methods": [
+        {
+          "source": "luminor_ob_ee",
+          "display_name": "Luminor Bank AS",
+          "country_code": "EE",
+          "payment_link": null,
+          "logo_url": "https://payment.ecommerce.sebgroup.com/assets/payment_methods/luminor-d14493ff3d891df33914c3ccda014487676090d558b244e689a7297610be992b.svg",
+          "tokenization_supported": false,
+          "agreements_supported": true,
+          "custom_creditor_supported": true,
+          "available": true,
+          "bic": "RIKOEE22"
+        },
+        {
+          "source": "coop_ob_ee",
+          "display_name": "Coop Pank AS",
+          "country_code": "EE",
+          "payment_link": null,
+          "logo_url": "https://payment.ecommerce.sebgroup.com/assets/payment_methods/coop-9af0c77ea70bf9549cb8985aef4de705c3f477601d574d8f73b9365daf9022d8.svg",
+          "tokenization_supported": false,
+          "agreements_supported": true,
+          "custom_creditor_supported": true,
+          "available": true,
+          "bic": "EKRDEE22"
+        },
+        {
+          "source": "citadele_ob_ee",
+          "display_name": "AS Citadele banka",
+          "country_code": "EE",
+          "payment_link": null,
+          "logo_url": "https://payment.ecommerce.sebgroup.com/assets/payment_methods/citadele-cd31262556933867a62278001cf1d4f9b9a41c5038ee20efea6adc16067aee28.svg",
+          "tokenization_supported": false,
+          "agreements_supported": false,
+          "custom_creditor_supported": true,
+          "available": true,
+          "bic": "PARXEE22"
+        },
+        {
+          "source": "lhv_ob_ee",
+          "display_name": "LHV Bank AS",
+          "country_code": "EE",
+          "payment_link": null,
+          "logo_url": "https://payment.ecommerce.sebgroup.com/assets/payment_methods/lhv-fc22e38aa5a9d1a127c14daa264a4c642aa9f3320d186bedcb14d96b91920446.svg",
+          "tokenization_supported": true,
+          "agreements_supported": true,
+          "custom_creditor_supported": true,
+          "available": true,
+          "bic": "LHVBEE22"
+        },
+        {
+          "source": "swed_ob_ee",
+          "display_name": "Swedbank AS",
+          "country_code": "EE",
+          "payment_link": null,
+          "logo_url": "https://payment.ecommerce.sebgroup.com/assets/payment_methods/swedbank-906c39ec77508701740161e5ef9086779323f1c4643680e6d6f2d1776d924d6c.svg",
+          "tokenization_supported": true,
+          "agreements_supported": true,
+          "custom_creditor_supported": true,
+          "available": true,
+          "bic": "HABAEE2X"
+        },
+        {
+          "source": "seb_ob_ee",
+          "display_name": "AS SEB Pank",
+          "country_code": "EE",
+          "payment_link": null,
+          "logo_url": "https://payment.ecommerce.sebgroup.com/assets/payment_methods/seb-8099b005a2a78dab9b2002ee1d53da9f8960f78e5dbd4b19054daeef27819fcf.svg",
+          "tokenization_supported": true,
+          "agreements_supported": true,
+          "custom_creditor_supported": true,
+          "available": true,
+          "bic": "EEUHEE2X"
+        },
+        {
+          "source": "revolut_ob",
+          "display_name": "Revolut",
+          "country_code": null,
+          "payment_link": null,
+          "logo_url": "https://payment.ecommerce.sebgroup.com/assets/payment_methods/revolut-6ba9ee497575ff1082321d9224102be4877e5948d998b9e0f8a0fd08fbadeb90.svg",
+          "tokenization_supported": false,
+          "agreements_supported": false,
+          "custom_creditor_supported": true,
+          "available": true,
+          "bic": "REVOEE21"
+        },
+        {
+          "source": "card",
+          "applepay_custom_available": true,
+          "applepay_merchant_identifier": "d5cc7a43-85dd-4781-bff1-602ff6ae5487",
+          "googlepay_custom_available": true,
+          "display_name": "VISA/MasterCard",
+          "country_code": null,
+          "payment_link": null,
+          "logo_url": "https://payment.ecommerce.sebgroup.com/assets/payment_methods/card-a66312a32bdfd28279262e4ad4713ead14d2a78549dff9213029e33f18672119.svg",
+          "applepay_available": true,
+          "googlepay_available": true,
+          "wallet_display_name": "",
+          "tokenization_supported": true,
+          "agreements_supported": false,
+          "custom_creditor_supported": false,
+          "available": true,
+          "card_identifier": "scheme"
+        }
+      ]
+    }
+  }
+}

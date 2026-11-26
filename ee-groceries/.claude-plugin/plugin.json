@@ -1,0 +1,9 @@
+{
+  "name": "ee-groceries",
+  "description": "Grocery shopping at Estonian online stores (Selver, Barbora, Rimi) via their own web APIs: search, compare prices, nutrition, pictures, cart, delivery slots, orders, favorites",
+  "version": "3.0.0",
+  "author": {
+    "name": "Erko Risthein"
+  },
+  "repository": "https://github.com/ErkoRisthein/prisma-market-claude-skill"
+}

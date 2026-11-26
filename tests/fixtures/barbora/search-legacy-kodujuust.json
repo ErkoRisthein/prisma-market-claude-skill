@@ -1,0 +1,335 @@
+{
+  "sortOptionsForWeb": [],
+  "filterOptionsForWeb": [
+    {
+      "id": "discountType",
+      "title": "Allahindlus",
+      "values": [
+        {
+          "id": "1",
+          "value": "Allahindlusega"
+        },
+        {
+          "id": "2",
+          "value": "Ilma AITÄH pakkumisteta ja allahindluseta"
+        },
+        {
+          "id": "5",
+          "value": "koos AITÄH pakkumistega"
+        }
+      ]
+    },
+    {
+      "id": "country",
+      "title": "Päritoluriik",
+      "values": [
+        {
+          "id": "EE",
+          "value": "Eesti"
+        },
+        {
+          "id": "GR",
+          "value": "Kreeka"
+        },
+        {
+          "id": "PL",
+          "value": "Poola"
+        }
+      ]
+    },
+    {
+      "id": "brand",
+      "title": "Kaubamärk",
+      "values": [
+        {
+          "id": "310",
+          "value": "ALMA"
+        },
+        {
+          "id": "957",
+          "value": "CHEF LUNDEN"
+        },
+        {
+          "id": "811",
+          "value": "FARM MILK"
+        },
+        {
+          "id": "296",
+          "value": "FARMI"
+        },
+        {
+          "id": "351",
+          "value": "MEISTRITE KVALITEET"
+        },
+        {
+          "id": "319",
+          "value": "PIIMAMEISTER OTTO"
+        },
+        {
+          "id": "255",
+          "value": "TERE"
+        },
+        {
+          "id": "2695",
+          "value": "WELL DONE"
+        }
+      ]
+    }
+  ],
+  "count": 31,
+  "suggestedProductsCount": 29,
+  "limit": 0,
+  "offset": 0,
+  "categories": [
+    {
+      "id": "9b040da7-5dca-4262-b05d-dd04ba57f68b",
+      "title": "Kodujuustud",
+      "parent_id": "6bfd8d3c-47d4-43d7-8a70-914b1d4ba2d0",
+      "product_count": 22,
+      "children_count": 0,
+      "BannerModel": null,
+      "category_code": "9b040da7-5dca-4262-b05d-dd04ba57f68b",
+      "rootCategory": "4285f7d7-5d92-4eb2-a85c-4772fed50091",
+      "products": [],
+      "url": "kodujuustud",
+      "url_parent": "kohupiimatooted",
+      "url_root": "piimatooted-ja-munad",
+      "icon_name": null,
+      "inventory_group_tag": null
+    }
+  ],
+  "suggestedCategories": [],
+  "suggestedProducts": [],
+  "searchString": "kodujuust",
+  "products": [
+    {
+      "is_adult": false,
+      "inFavorites": false,
+      "extra": {
+        "is_sellout": true,
+        "discount": 0.0,
+        "buy_x_quantity_for_y_price_promo": null,
+        "buy_x_or_more_promo": null,
+        "maxi_pack_price_promo": null,
+        "is_with_card": true,
+        "extra_loyalty_points": null,
+        "is_new": false,
+        "is_top": false,
+        "is_time": null,
+        "is_today": false,
+        "is_gift_available": false,
+        "is_not_available_for_pup": false
+      },
+      "attributes": {
+        "list": []
+      },
+      "show_promo_label": true,
+      "show_promo_price": true,
+      "show_promo_surrogate": false,
+      "show_maxima_label": false,
+      "giftsCampaignItems": null,
+      "segment_id": null,
+      "id": "000000000000276889",
+      "title": "Kodujuust ALMA murakamoosiga, 200g",
+      "category_id": "00000000-0000-0000-0000-000000000000",
+      "category_name_full_path": null,
+      "category_path_url": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud",
+      "root_category_id": null,
+      "brand_name": "ALMA",
+      "brand_id": 310,
+      "shopcode": "T032",
+      "picking_actions": [],
+      "price": 1.59,
+      "retail_price": 1.99,
+      "image": "https://cdn.barbora.ee/products/18163126-57c9-4192-bdcb-419fba23d09f_s.png",
+      "big_image": "https://cdn.barbora.ee/products/18163126-57c9-4192-bdcb-419fba23d09f_m.png",
+      "images_original": [
+        "https://cdn.barbora.ee/products/18163126-57c9-4192-bdcb-419fba23d09f.png"
+      ],
+      "comparative_unit": "kg",
+      "comparative_unit_price": 7.95,
+      "comparative_unit_price_brutto": 9.95,
+      "comparative_unit_price_netto": 7.95,
+      "show_comparative_unit_price_netto": true,
+      "promotion": {
+        "oldPrice": 1.99,
+        "oldComparativeRate": 9.95,
+        "oldComparativeRateNetto": 9.95,
+        "percentage": 20,
+        "minQuantity": 1,
+        "orMore": false,
+        "id": "3802806",
+        "type": "LOYALTY_PRICE",
+        "loyaltyCardRequired": true,
+        "mixAndMatch": false,
+        "promoVisibility": "VISIBLE"
+      },
+      "promotionGroup": null,
+      "units": [
+        {
+          "id": 0,
+          "price": 1.59,
+          "retail_price": 1.99,
+          "unit": "tk",
+          "min": 1.0,
+          "max": 10.0,
+          "step": 1.0,
+          "defaultValue": 1.0
+        }
+      ],
+      "status": "active",
+      "own_inventory": false,
+      "ShowInOffersFrom": null,
+      "ShowInOffersTo": null,
+      "Url": "kodujuust-alma-murakamoosiga-200-g",
+      "ExternalSuppliers": null,
+      "is_made_in_Eu": false,
+      "is_made_in_Home_Country": false,
+      "is_available_for_donations": false,
+      "inventory_type": 1
+    },
+    {
+      "is_adult": false,
+      "inFavorites": false,
+      "extra": {
+        "is_sellout": true,
+        "discount": 0.0,
+        "buy_x_quantity_for_y_price_promo": null,
+        "buy_x_or_more_promo": null,
+        "maxi_pack_price_promo": null,
+        "is_with_card": false,
+        "extra_loyalty_points": null,
+        "is_new": false,
+        "is_top": false,
+        "is_time": null,
+        "is_today": false,
+        "is_gift_available": false,
+        "is_not_available_for_pup": false
+      },
+      "attributes": {
+        "list": []
+      },
+      "show_promo_label": true,
+      "show_promo_price": true,
+      "show_promo_surrogate": false,
+      "show_maxima_label": false,
+      "giftsCampaignItems": null,
+      "segment_id": null,
+      "id": "000000000000445417",
+      "title": "Kodujuust FARMI hapukoorega, 330g",
+      "category_id": "00000000-0000-0000-0000-000000000000",
+      "category_name_full_path": null,
+      "category_path_url": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud",
+      "root_category_id": null,
+      "brand_name": "FARMI",
+      "brand_id": 296,
+      "shopcode": "T032",
+      "picking_actions": [],
+      "price": 1.29,
+      "retail_price": 2.09,
+      "image": "https://cdn.barbora.ee/products/955bd67b-7a74-439e-8f16-f793f06f736f_s.png",
+      "big_image": "https://cdn.barbora.ee/products/955bd67b-7a74-439e-8f16-f793f06f736f_m.png",
+      "images_original": [
+        "https://cdn.barbora.ee/products/955bd67b-7a74-439e-8f16-f793f06f736f.png"
+      ],
+      "comparative_unit": "kg",
+      "comparative_unit_price": 3.91,
+      "comparative_unit_price_brutto": 6.33,
+      "comparative_unit_price_netto": 3.91,
+      "show_comparative_unit_price_netto": true,
+      "promotion": {
+        "oldPrice": 2.09,
+        "oldComparativeRate": 6.33,
+        "oldComparativeRateNetto": 6.33,
+        "percentage": 38,
+        "minQuantity": 1,
+        "orMore": false,
+        "id": "3926079",
+        "type": "DISCOUNT_PRICE",
+        "loyaltyCardRequired": false,
+        "mixAndMatch": false,
+        "promoVisibility": "VISIBLE"
+      },
+      "promotionGroup": null,
+      "units": [
+        {
+          "id": 0,
+          "price": 1.29,
+          "retail_price": 2.09,
+          "unit": "tk",
+          "min": 1.0,
+          "max": 10.0,
+          "step": 1.0,
+          "defaultValue": 1.0
+        }
+      ],
+      "status": "active",
+      "own_inventory": false,
+      "ShowInOffersFrom": "2026-11-24T00:00:00Z",
+      "ShowInOffersTo": "2026-11-30T00:00:00Z",
+      "Url": "kodujuust-farmi-hapukoorega-330-g",
+      "ExternalSuppliers": null,
+      "is_made_in_Eu": false,
+      "is_made_in_Home_Country": false,
+      "is_available_for_donations": false,
+      "inventory_type": 1
+    },
+    {
+      "is_adult": false,
+      "inFavorites": false,
+      "attributes": {
+        "list": []
+      },
+      "show_promo_label": true,
+      "show_promo_price": true,
+      "show_promo_surrogate": false,
+      "show_maxima_label": false,
+      "giftsCampaignItems": null,
+      "segment_id": null,
+      "id": "000000000000447820",
+      "title": "Kodujuust TERE klassikaline 4% 300g",
+      "category_id": "00000000-0000-0000-0000-000000000000",
+      "category_name_full_path": null,
+      "category_path_url": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud",
+      "root_category_id": null,
+      "brand_name": "TERE",
+      "brand_id": 255,
+      "shopcode": "T032",
+      "picking_actions": [],
+      "price": 1.99,
+      "image": "https://cdn.barbora.ee/products/f36d788b-3a80-4315-81d6-b9f30d4cf171_s.png",
+      "big_image": "https://cdn.barbora.ee/products/f36d788b-3a80-4315-81d6-b9f30d4cf171_m.png",
+      "images_original": [
+        "https://cdn.barbora.ee/products/f36d788b-3a80-4315-81d6-b9f30d4cf171.jpeg"
+      ],
+      "comparative_unit": "kg",
+      "comparative_unit_price": 6.63,
+      "comparative_unit_price_brutto": 6.63,
+      "comparative_unit_price_netto": 6.63,
+      "show_comparative_unit_price_netto": true,
+      "promotion": null,
+      "promotionGroup": null,
+      "units": [
+        {
+          "id": 0,
+          "price": 1.99,
+          "unit": "tk",
+          "min": 1.0,
+          "max": 10.0,
+          "step": 1.0,
+          "defaultValue": 1.0
+        }
+      ],
+      "status": "active",
+      "own_inventory": false,
+      "ShowInOffersFrom": null,
+      "ShowInOffersTo": null,
+      "Url": "kodujuust-tere-klassikaline-4-proc-300-g",
+      "ExternalSuppliers": null,
+      "is_made_in_Eu": false,
+      "is_made_in_Home_Country": false,
+      "is_available_for_donations": false,
+      "inventory_type": 1
+    }
+  ]
+}

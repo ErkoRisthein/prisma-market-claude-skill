@@ -1,0 +1,13 @@
+{
+  "code": "validationError",
+  "title": "errors.eshopApi.ValidationError",
+  "detail": "One or more validation errors have occured.",
+  "validationErrors": [
+    {
+      "field": "limit",
+      "error": "limitMustBeInRange",
+      "message": "'limit' must be in range between 1 and 200."
+    }
+  ],
+  "context": null
+}

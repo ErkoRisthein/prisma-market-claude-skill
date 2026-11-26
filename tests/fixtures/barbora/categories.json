@@ -1,0 +1,302 @@
+[
+  {
+    "categoryId": "5529bf92-8c13-41ec-979d-ec885e0a1a6e",
+    "name": "Köögiviljad, puuviljad",
+    "names": [
+      {
+        "language": "ru",
+        "name": "Фрукты, овощи"
+      },
+      {
+        "language": "et",
+        "name": "Köögiviljad, puuviljad"
+      },
+      {
+        "language": "en",
+        "name": "Vegetables and fruits"
+      }
+    ],
+    "shortId": "500B",
+    "url": "koogiviljad-puuviljad",
+    "fullUrl": "c/500B/koogiviljad-puuviljad",
+    "type": "Standard",
+    "isOutOfStockVisible": true,
+    "parentShortId": null,
+    "position": 1,
+    "icon": {
+      "id": "c8706410-fb6b-4d1e-9139-8656a9e6f841",
+      "filenameDisk": "c8706410-fb6b-4d1e-9139-8656a9e6f841.png",
+      "title": "500 B Vegetables and Fruits",
+      "type": "image/png"
+    },
+    "children": [
+      {
+        "categoryId": "f1bf1803-a9d4-4bab-8617-1e2a65816d15",
+        "name": "Puuviljad ja marjad",
+        "names": [
+          {
+            "language": "ru",
+            "name": "Фрукты и ягоды"
+          },
+          {
+            "language": "et",
+            "name": "Puuviljad ja marjad"
+          },
+          {
+            "language": "en",
+            "name": "Fruits and berries"
+          }
+        ],
+        "shortId": "1VV2",
+        "url": "puuviljad-ja-marjad",
+        "fullUrl": "c/1VV2/koogiviljad-puuviljad/puuviljad-ja-marjad",
+        "type": "Standard",
+        "isOutOfStockVisible": true,
+        "parentCategoryId": "5529bf92-8c13-41ec-979d-ec885e0a1a6e",
+        "parentShortId": "500B",
+        "position": 1,
+        "icon": {
+          "id": "8e4e9f12-5a50-47d5-8e85-8ae5ef870dc8",
+          "filenameDisk": "8e4e9f12-5a50-47d5-8e85-8ae5ef870dc8.jpg",
+          "title": "1 V V2 Fruits and Berries",
+          "type": "image/jpeg"
+        },
+        "children": [
+          {
+            "categoryId": "dfd79df8-bc2f-4ef5-b19c-d7be4da44255",
+            "name": "Õunad ja pirnid ",
+            "names": [
+              {
+                "language": "ru",
+                "name": "Яблоки и груши"
+              },
+              {
+                "language": "en",
+                "name": "Apples and pears"
+              },
+              {
+                "language": "et",
+                "name": "Õunad ja pirnid "
+              }
+            ],
+            "shortId": "WDD6",
+            "url": "ounad-ja-pirnid",
+            "fullUrl": "c/WDD6/koogiviljad-puuviljad/puuviljad-ja-marjad/ounad-ja-pirnid",
+            "type": "Standard",
+            "isOutOfStockVisible": true,
+            "parentCategoryId": "f1bf1803-a9d4-4bab-8617-1e2a65816d15",
+            "parentShortId": "1VV2",
+            "position": 1,
+            "icon": {
+              "id": "6ccf2e32-608b-4821-b30c-fd534ea7ffa2",
+              "filenameDisk": "6ccf2e32-608b-4821-b30c-fd534ea7ffa2.jpg",
+              "title": "Wd D6 Apples and Pears",
+              "type": "image/jpeg"
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "categoryId": "9a9c75c3-6010-4bc8-9c58-0acec0142db4",
+    "name": "Piimatooted ja munad",
+    "names": [
+      {
+        "language": "et",
+        "name": "Piimatooted ja munad"
+      },
+      {
+        "language": "en",
+        "name": "Dairy, eggs and mayonnaise"
+      },
+      {
+        "language": "ru",
+        "name": "Молочные продукты и яйца"
+      }
+    ],
+    "shortId": "GAAR",
+    "url": "piimatooted-ja-munad",
+    "fullUrl": "c/GAAR/piimatooted-ja-munad",
+    "type": "Standard",
+    "isOutOfStockVisible": true,
+    "parentShortId": null,
+    "position": 2,
+    "icon": {
+      "id": "c57aab34-228a-4469-a4f2-21eaefbe2886",
+      "filenameDisk": "c57aab34-228a-4469-a4f2-21eaefbe2886.png",
+      "title": "Gaar Dairy Eggs and Mayonnaise",
+      "type": "image/png"
+    },
+    "children": [
+      {
+        "categoryId": "1969c5e5-f700-4deb-9f6f-1443c88a527f",
+        "name": "Kohupiimatooted",
+        "names": [
+          {
+            "language": "ru",
+            "name": "Творожные продукты"
+          },
+          {
+            "language": "et",
+            "name": "Kohupiimatooted"
+          },
+          {
+            "language": "en",
+            "name": "Curd cheese products"
+          }
+        ],
+        "shortId": "ZYSK",
+        "url": "kohupiimatooted",
+        "fullUrl": "c/ZYSK/piimatooted-ja-munad/kohupiimatooted",
+        "type": "Standard",
+        "isOutOfStockVisible": true,
+        "parentCategoryId": "9a9c75c3-6010-4bc8-9c58-0acec0142db4",
+        "parentShortId": "GAAR",
+        "position": 7,
+        "icon": {
+          "id": "3e865094-d25b-4b99-84b0-c823d2750825",
+          "filenameDisk": "3e865094-d25b-4b99-84b0-c823d2750825.jpg",
+          "title": "Zysk Curd Cheese Products",
+          "type": "image/jpeg"
+        },
+        "children": [
+          {
+            "categoryId": "c4e7467f-ab5f-4ada-bad3-a656e7892b40",
+            "name": "Kodujuustud",
+            "names": [
+              {
+                "language": "et",
+                "name": "Kodujuustud"
+              },
+              {
+                "language": "ru",
+                "name": "Зернистый творог"
+              },
+              {
+                "language": "en",
+                "name": "Cottage cheese"
+              }
+            ],
+            "shortId": "2KA9",
+            "url": "kodujuustud",
+            "fullUrl": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud",
+            "type": "Standard",
+            "isOutOfStockVisible": true,
+            "parentCategoryId": "1969c5e5-f700-4deb-9f6f-1443c88a527f",
+            "parentShortId": "ZYSK",
+            "position": 1,
+            "icon": {
+              "id": "086e4a2d-6d82-4944-bd3c-d9a17652d579",
+              "filenameDisk": "086e4a2d-6d82-4944-bd3c-d9a17652d579.jpg",
+              "title": "2 K A9 Cottage Cheese",
+              "type": "image/jpeg"
+            },
+            "children": []
+          },
+          {
+            "categoryId": "7bff204c-6dfa-4f3f-aeb8-6ddc9b804bf7",
+            "name": "Kohupiimad",
+            "names": [
+              {
+                "language": "en",
+                "name": "Curd cheese"
+              },
+              {
+                "language": "ru",
+                "name": "Творог"
+              },
+              {
+                "language": "et",
+                "name": "Kohupiimad"
+              }
+            ],
+            "shortId": "O4M5",
+            "url": "kohupiimad",
+            "fullUrl": "c/O4M5/piimatooted-ja-munad/kohupiimatooted/kohupiimad",
+            "type": "Standard",
+            "isOutOfStockVisible": true,
+            "parentCategoryId": "1969c5e5-f700-4deb-9f6f-1443c88a527f",
+            "parentShortId": "ZYSK",
+            "position": 2,
+            "icon": {
+              "id": "3dabca3f-5acf-4ae0-a696-7960eeef7996",
+              "filenameDisk": "3dabca3f-5acf-4ae0-a696-7960eeef7996.jpg",
+              "title": "O4 M5 Curd Cheese",
+              "type": "image/jpeg"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "categoryId": "b1c4f519-4fe6-4f39-b074-1cb93e0f5237",
+        "name": "Piimad",
+        "names": [
+          {
+            "language": "ru",
+            "name": "Молоко"
+          },
+          {
+            "language": "et",
+            "name": "Piimad"
+          },
+          {
+            "language": "en",
+            "name": "Milk"
+          }
+        ],
+        "shortId": "6QPD",
+        "url": "piimad",
+        "fullUrl": "c/6QPD/piimatooted-ja-munad/piimad",
+        "type": "Standard",
+        "isOutOfStockVisible": true,
+        "parentCategoryId": "9a9c75c3-6010-4bc8-9c58-0acec0142db4",
+        "parentShortId": "GAAR",
+        "position": 1,
+        "icon": {
+          "id": "5727a91e-6aa7-4720-95ef-f7aa1bf75a4f",
+          "filenameDisk": "5727a91e-6aa7-4720-95ef-f7aa1bf75a4f.jpg",
+          "title": "6 Qpd Milk",
+          "type": "image/jpeg"
+        },
+        "children": [
+          {
+            "categoryId": "f0533f98-6e59-49a5-860b-ec86ad6a3de6",
+            "name": "Piimad",
+            "names": [
+              {
+                "language": "en",
+                "name": "Pasteurised milk"
+              },
+              {
+                "language": "ru",
+                "name": "Молоко"
+              },
+              {
+                "language": "et",
+                "name": "Piimad"
+              }
+            ],
+            "shortId": "TWQD",
+            "url": "piimad",
+            "fullUrl": "c/TWQD/piimatooted-ja-munad/piimad/piimad",
+            "type": "Standard",
+            "isOutOfStockVisible": true,
+            "parentCategoryId": "b1c4f519-4fe6-4f39-b074-1cb93e0f5237",
+            "parentShortId": "6QPD",
+            "position": 1,
+            "icon": {
+              "id": "c4efdcfb-8bc9-4a58-acd4-d3f1fea4b8e8",
+              "filenameDisk": "c4efdcfb-8bc9-4a58-acd4-d3f1fea4b8e8.jpg",
+              "title": "Twqd Pasteurised Milk",
+              "type": "image/jpeg"
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]

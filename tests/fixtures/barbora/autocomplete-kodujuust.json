@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": "000000000000917431",
+      "shopCode": "T032",
+      "title": "Kodujuust ALMA 5%,380g",
+      "image": "https://cdn.barbora.ee/products/3a448a0d-49a7-4d9c-b64d-3161ba7df4d0_s.png",
+      "imagesOriginal": [
+        "https://cdn.barbora.ee/products/3a448a0d-49a7-4d9c-b64d-3161ba7df4d0.png"
+      ],
+      "url": "kodujuust-alma-5-proc-380-g",
+      "price": 1.85,
+      "unit": {
+        "type": "units",
+        "min": 1.0,
+        "max": 10.0,
+        "step": 1.0,
+        "initialValue": 1.0
+      },
+      "pickingAction": null,
+      "ageLimitation": null,
+      "brand": "ALMA"
+    },
+    {
+      "id": "000000000001126360",
+      "shopCode": "T032",
+      "title": "Kodujuust OTTO klassikaline, 330g",
+      "image": "https://cdn.barbora.ee/products/7710ee12-41ba-4ad3-adbd-001c6f907eec_s.png",
+      "imagesOriginal": [
+        "https://cdn.barbora.ee/products/7710ee12-41ba-4ad3-adbd-001c6f907eec.png"
+      ],
+      "url": "kodujuust-otto-klassikaline-330-g",
+      "price": 1.85,
+      "unit": {
+        "type": "units",
+        "min": 1.0,
+        "max": 10.0,
+        "step": 1.0,
+        "initialValue": 1.0
+      },
+      "pickingAction": null,
+      "ageLimitation": null,
+      "brand": "PIIMAMEISTER OTTO"
+    },
+    {
+      "id": "000000000000276889",
+      "shopCode": "T032",
+      "title": "Kodujuust ALMA murakamoosiga, 200g",
+      "image": "https://cdn.barbora.ee/products/18163126-57c9-4192-bdcb-419fba23d09f_s.png",
+      "imagesOriginal": [
+        "https://cdn.barbora.ee/products/18163126-57c9-4192-bdcb-419fba23d09f.png"
+      ],
+      "url": "kodujuust-alma-murakamoosiga-200-g",
+      "price": 1.59,
+      "unit": {
+        "type": "units",
+        "min": 1.0,
+        "max": 10.0,
+        "step": 1.0,
+        "initialValue": 1.0
+      },
+      "pickingAction": null,
+      "ageLimitation": null,
+      "brand": "ALMA"
+    }
+  ],
+  "hasMoreProducts": true,
+  "categories": [
+    {
+      "id": "2KA9",
+      "legacyId": null,
+      "shortId": "2KA9",
+      "title": "Kodujuustud",
+      "url": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud"
+    },
+    {
+      "id": "V98F",
+      "legacyId": null,
+      "shortId": "V98F",
+      "title": "Kõvajuustud",
+      "url": "c/V98F/piimatooted-ja-munad/juustud/kovajuustud"
+    }
+  ]
+}

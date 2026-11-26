@@ -1,0 +1,235 @@
+{
+  "inventories": [
+    {
+      "id": "000000000001391340",
+      "shopCode": "T032",
+      "title": "Glasuurkohuke popkorni Murr VILVI 40g",
+      "inFavorites": false,
+      "image": "https://cdn.barbora.ee/products/da1e9778-2251-4c44-bad7-f679bbb9ec7f_s.png",
+      "imagesOriginal": [
+        "https://cdn.barbora.ee/products/da1e9778-2251-4c44-bad7-f679bbb9ec7f.png"
+      ],
+      "url": "glasuurkohuke-popkorni-murr-vilvi-40-g",
+      "categoryPathUrl": "c/PO9N/piimatooted-ja-munad/kohupiimatooted/kohukesed",
+      "categoryShortId": "PO9N",
+      "categoryId": "00000000-0000-0000-0000-000000000000",
+      "price": 0.57,
+      "promotion": null,
+      "container": null,
+      "expirationDays": null,
+      "productAttributes": [],
+      "comparativeUnit": {
+        "type": "kg",
+        "price": 14.25,
+        "priceNet": 14.25,
+        "showNetPrice": true
+      },
+      "unit": {
+        "type": "units",
+        "min": 1.0,
+        "max": 15.0,
+        "step": 1.0,
+        "initialValue": 1.0
+      },
+      "pickingAction": null,
+      "status": "active",
+      "ageLimitation": null,
+      "isAlcohol": false,
+      "inventoryType": "regular",
+      "popupText": null,
+      "brand": "MURR"
+    },
+    {
+      "id": "000000000001215759",
+      "shopCode": "T032",
+      "title": "Kohuke LIISU šok.kook marmelaaditük.,38g",
+      "inFavorites": false,
+      "image": "https://cdn.barbora.ee/products/e6817a8a-2f67-4e31-901a-93a133e0db8f_s.png",
+      "imagesOriginal": [
+        "https://cdn.barbora.ee/products/e6817a8a-2f67-4e31-901a-93a133e0db8f.png"
+      ],
+      "url": "kohuke-liisu-sok-kook-marmelaadituk-38-g",
+      "categoryPathUrl": "c/PO9N/piimatooted-ja-munad/kohupiimatooted/kohukesed",
+      "categoryShortId": "PO9N",
+      "categoryId": "00000000-0000-0000-0000-000000000000",
+      "price": 0.57,
+      "promotion": null,
+      "container": null,
+      "expirationDays": null,
+      "productAttributes": [],
+      "comparativeUnit": {
+        "type": "kg",
+        "price": 15.0,
+        "priceNet": 15.0,
+        "showNetPrice": true
+      },
+      "unit": {
+        "type": "units",
+        "min": 1.0,
+        "max": 15.0,
+        "step": 1.0,
+        "initialValue": 1.0
+      },
+      "pickingAction": null,
+      "status": "outOfStock",
+      "ageLimitation": null,
+      "isAlcohol": false,
+      "inventoryType": "regular",
+      "popupText": null,
+      "brand": "LIISU"
+    },
+    {
+      "id": "000000000001012692",
+      "shopCode": "T032",
+      "title": "Glasuurkohuke Murr VILVI mascarpone, 40g",
+      "inFavorites": false,
+      "image": "https://cdn.barbora.ee/products/c4881466-ef02-4e98-96d7-0c201c36b633_s.png",
+      "imagesOriginal": [
+        "https://cdn.barbora.ee/products/c4881466-ef02-4e98-96d7-0c201c36b633.png"
+      ],
+      "url": "glasuurkohuke-murr-vilvi-mascarpone-40-g",
+      "categoryPathUrl": "c/PO9N/piimatooted-ja-munad/kohupiimatooted/kohukesed",
+      "categoryShortId": "PO9N",
+      "categoryId": "00000000-0000-0000-0000-000000000000",
+      "price": 0.58,
+      "promotion": null,
+      "container": null,
+      "expirationDays": null,
+      "productAttributes": [],
+      "comparativeUnit": {
+        "type": "kg",
+        "price": 14.5,
+        "priceNet": 14.5,
+        "showNetPrice": true
+      },
+      "unit": {
+        "type": "units",
+        "min": 1.0,
+        "max": 15.0,
+        "step": 1.0,
+        "initialValue": 1.0
+      },
+      "pickingAction": null,
+      "status": "active",
+      "ageLimitation": null,
+      "isAlcohol": false,
+      "inventoryType": "regular",
+      "popupText": null,
+      "brand": "MURR"
+    }
+  ],
+  "offset": 60,
+  "limit": 60,
+  "count": 1005,
+  "orderingOptions": [
+    "brand",
+    "priceAsc",
+    "priceDesc",
+    "comparativePriceAsc",
+    "comparativePriceDesc"
+  ],
+  "discountFilter": [
+    "offer",
+    "regularPrice",
+    "loyalty"
+  ],
+  "countryFilter": [
+    {
+      "id": "BE",
+      "value": "Belgia",
+      "count": 32
+    },
+    {
+      "id": "EE",
+      "value": "Eesti",
+      "count": 487
+    },
+    {
+      "id": "EU",
+      "value": "Euroopa Liit",
+      "count": 6
+    },
+    {
+      "id": "ES",
+      "value": "Hispaania",
+      "count": 1
+    },
+    {
+      "id": "NL",
+      "value": "Holland",
+      "count": 23
+    }
+  ],
+  "brandFilter": [
+    {
+      "id": "AASA",
+      "value": "AASA",
+      "count": 9
+    },
+    {
+      "id": "ACTIMEL",
+      "value": "ACTIMEL",
+      "count": 12
+    },
+    {
+      "id": "ACTIVIA",
+      "value": "ACTIVIA",
+      "count": 6
+    },
+    {
+      "id": "AIRAN",
+      "value": "AIRAN",
+      "count": 1
+    },
+    {
+      "id": "ALMA",
+      "value": "ALMA",
+      "count": 95
+    }
+  ],
+  "attributeFilter": [
+    {
+      "option": "eFree",
+      "count": 14
+    },
+    {
+      "option": "lactoseFree",
+      "count": 146
+    },
+    {
+      "option": "sugarFree",
+      "count": 8
+    },
+    {
+      "option": "vegetarian",
+      "count": 52
+    },
+    {
+      "option": "glutenFree",
+      "count": 22
+    },
+    {
+      "option": "eco",
+      "count": 6
+    }
+  ],
+  "categoryMetadata": {
+    "type": "standard",
+    "url": "c/GAAR/piimatooted-ja-munad",
+    "displayNames": [
+      {
+        "name": "Piimatooted ja munad",
+        "language": "et"
+      },
+      {
+        "name": "Молочные продукты и яйца",
+        "language": "ru"
+      },
+      {
+        "name": "Dairy, eggs and mayonnaise",
+        "language": "en"
+      }
+    ]
+  },
+  "resultId": "d024f497-0a98-4140-9744-417272cd20f6"
+}

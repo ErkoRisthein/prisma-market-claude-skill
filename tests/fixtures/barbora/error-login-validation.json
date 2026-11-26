@@ -1,0 +1,23 @@
+{
+  "code": "validationError",
+  "title": "errors.eshopApi.ValidationError",
+  "detail": "One or more validation errors have occured.",
+  "validationErrors": [
+    {
+      "field": "email",
+      "error": "emailRequired",
+      "message": "'email' is required."
+    },
+    {
+      "field": "email",
+      "error": "emailInvalidFormat",
+      "message": "'email' does not match email format."
+    },
+    {
+      "field": "password",
+      "error": "passwordRequired",
+      "message": "'password' is required."
+    }
+  ],
+  "context": null
+}

@@ -1,0 +1,6 @@
+{
+ "_fixture_note": "PUT /epood/cart/change without X-XSRF-TOKEN -> HTTP 419",
+ "response": {
+  "message": "CSRF token mismatch."
+ }
+}

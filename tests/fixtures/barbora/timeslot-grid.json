@@ -1,0 +1,61 @@
+{
+ "reservationExpiration": 0,
+ "additionReservationExpiration": 0,
+ "gridSettings": {
+  "days": [
+   "2026-11-25",
+   "2026-11-26"
+  ],
+  "hours": [
+   "09:00 - 10:00",
+   "10:00 - 11:00",
+   "11:00 - 12:00"
+  ]
+ },
+ "days": [
+  {
+   "id": "2026-11-25",
+   "hours": []
+  },
+  {
+   "id": "2026-11-26",
+   "hours": [
+    {
+     "availableAlcohol": true,
+     "isUnavailableBecauseOfAlcoholSellingDelay": false,
+     "pickingHour": 18,
+     "isWithinWorkingHours": false,
+     "id": "569bc637-bb1e-45f1-9c6b-4d1184cdd36d",
+     "dayId": null,
+     "deliveryTime": "2026-11-26T10:00:00",
+     "hour": "10:00 - 11:00",
+     "price": 2.99,
+     "defaultPrice": null,
+     "showEarlierOption": false,
+     "shopCode": "T032"
+    },
+    {
+     "availableAlcohol": true,
+     "isUnavailableBecauseOfAlcoholSellingDelay": false,
+     "pickingHour": 18,
+     "isWithinWorkingHours": false,
+     "id": "cb9e839c-8e08-4e0b-8e1b-781374b47de0",
+     "dayId": null,
+     "deliveryTime": "2026-11-26T11:00:00",
+     "hour": "11:00 - 12:00",
+     "price": 2.99,
+     "defaultPrice": null,
+     "showEarlierOption": false,
+     "shopCode": "T032"
+    }
+   ]
+  }
+ ],
+ "priorityDeliveryInformation": {
+  "timeslotId": null,
+  "dayId": null,
+  "status": "UNAVAILABLE_FOR_ADDRESS",
+  "price": null,
+  "shopCode": null
+ }
+}

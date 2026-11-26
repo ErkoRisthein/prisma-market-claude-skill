@@ -1,0 +1,14 @@
+#!/usr/bin/env -S uv run --quiet --script
+# /// script
+# requires-python = ">=3.11"
+# dependencies = ["selectolax>=0.3.27"]
+# ///
+"""Entry point: `groceries <command> ...`. See SKILL.md or `groceries --help`."""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.realpath(__file__)))
+
+from grocer.cli import main  # noqa: E402
+
+sys.exit(main())

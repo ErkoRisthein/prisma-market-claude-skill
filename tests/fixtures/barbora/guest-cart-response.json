@@ -1,0 +1,144 @@
+{
+  "cart": {
+    "ageRestriction": {
+      "status": "notAgeRestricted",
+      "minimumAge": null
+    },
+    "items": [
+      {
+        "id": "000000000000917431",
+        "title": "Kodujuust ALMA 5%,380g",
+        "price": 3.7,
+        "weightableDeposit": 0.0,
+        "quantity": 2.0,
+        "unit": {
+          "type": "units",
+          "min": 1.0,
+          "max": 10.0,
+          "step": 1.0,
+          "initialValue": 1.0
+        },
+        "comparativeUnit": {
+          "type": "kg",
+          "price": 4.87,
+          "priceNet": 4.87,
+          "showNetPrice": true
+        },
+        "url": "kodujuust-alma-5-proc-380-g",
+        "categoryPathUrl": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud",
+        "categoryShortId": "2KA9",
+        "categoryId": "00000000-0000-0000-0000-000000000000",
+        "image": "https://cdn.barbora.ee/products/3a448a0d-49a7-4d9c-b64d-3161ba7df4d0_s.png",
+        "imagesOriginal": [
+          "https://cdn.barbora.ee/products/3a448a0d-49a7-4d9c-b64d-3161ba7df4d0.png"
+        ],
+        "status": "active",
+        "substitutesAllowed": true,
+        "availableForDonations": false,
+        "donationCategoryId": null,
+        "isAlcohol": false,
+        "type": "Product"
+      },
+      {
+        "id": "000000000001126360",
+        "title": "Kodujuust OTTO klassikaline, 330g",
+        "price": 1.85,
+        "weightableDeposit": 0.0,
+        "quantity": 1.0,
+        "unit": {
+          "type": "units",
+          "min": 1.0,
+          "max": 10.0,
+          "step": 1.0,
+          "initialValue": 1.0
+        },
+        "comparativeUnit": {
+          "type": "kg",
+          "price": 5.61,
+          "priceNet": 5.61,
+          "showNetPrice": true
+        },
+        "url": "kodujuust-otto-klassikaline-330-g",
+        "categoryPathUrl": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud",
+        "categoryShortId": "2KA9",
+        "categoryId": "00000000-0000-0000-0000-000000000000",
+        "image": "https://cdn.barbora.ee/products/7710ee12-41ba-4ad3-adbd-001c6f907eec_s.png",
+        "imagesOriginal": [
+          "https://cdn.barbora.ee/products/7710ee12-41ba-4ad3-adbd-001c6f907eec.png"
+        ],
+        "status": "active",
+        "substitutesAllowed": false,
+        "availableForDonations": false,
+        "donationCategoryId": null,
+        "isAlcohol": false,
+        "type": "Product"
+      }
+    ],
+    "substitutesStatus": "partiallyEnabled",
+    "allItemsActive": true,
+    "inactiveItemCount": 0,
+    "summary": {
+      "id": "00000000-0000-0000-0000-000000000000",
+      "prices": {
+        "totalItemCount": 2,
+        "donations": 0.0,
+        "donationItemCount": 0,
+        "productPriceWithTareAndDiscounts": 5.55,
+        "productPriceWithoutTareAndDiscounts": 6.23,
+        "totalPrice": 8.73,
+        "tarePrice": 0.0,
+        "discount": 0.68,
+        "loyaltyProgramPoints": 0.0,
+        "deliveryFee": 0.0,
+        "packagingFee": 1.69,
+        "couponDiscount": 0.0,
+        "smallCartFee": 1.49,
+        "weightableDeposit": 0.0,
+        "smallCartFeeThreshold": 34.99,
+        "packagingFeeThresholds": [
+          {
+            "minPrice": null,
+            "maxPrice": 34.99,
+            "fee": 1.69
+          },
+          {
+            "minPrice": 35.0,
+            "maxPrice": 69.99,
+            "fee": 1.79
+          },
+          {
+            "minPrice": 70.0,
+            "maxPrice": 99.99,
+            "fee": 1.99
+          },
+          {
+            "minPrice": 100.0,
+            "maxPrice": 149.99,
+            "fee": 2.99
+          },
+          {
+            "minPrice": 150.0,
+            "maxPrice": 199.99,
+            "fee": 3.99
+          },
+          {
+            "minPrice": 200.0,
+            "maxPrice": null,
+            "fee": 4.99
+          }
+        ]
+      },
+      "progressBar": {
+        "currentProductSum": 5.55,
+        "minimalSumToMakeOrder": 19.99,
+        "minimalSumForFreeDelivery": 19.99,
+        "isFreeDeliveryAvailable": true
+      }
+    },
+    "shopCode": "T032",
+    "physicalShopCode": "T032",
+    "coupons": [],
+    "orderAdditions": []
+  },
+  "adjustments": []
+}

@@ -1,0 +1,1 @@
+{"code": 200, "result": {"message": "OK", "reservation": {"timeslot_id": 20919, "timeslot_method_id": 402, "reserved_date": "2026-11-28", "reserved_time_from": "2026-11-28 08:00:00", "reserved_time_to": "2026-11-28 09:00:00", "expired_at": "1795644601"}, "method": {"name": "Tellin kauba kulleriga (TALLINN)", "reserve_duration_min": 45}}}

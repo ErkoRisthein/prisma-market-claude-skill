@@ -16,3 +16,8 @@ snapshot*.md
 
 # Environment files (user credentials)
 .env
+
+# Python
+.venv/
+__pycache__/
+*.pyc

@@ -5,9 +5,9 @@
   },
   "plugins": [
     {
-      "name": "prisma-market",
-      "source": "./prisma-market",
-      "description": "Shop for groceries at Prisma Market (prismamarket.ee) via Claude Code"
+      "name": "ee-groceries",
+      "source": "./ee-groceries",
+      "description": "Grocery shopping at Estonian online stores (Selver, Barbora, Rimi) via Claude Code"
     }
   ]
 }

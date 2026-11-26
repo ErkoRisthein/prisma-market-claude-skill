@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "id": "000000000000917431",
+      "quantity": 2
+    },
+    {
+      "id": "000000000001126360",
+      "quantity": 1,
+      "substitutesAllowed": false
+    }
+  ]
+}

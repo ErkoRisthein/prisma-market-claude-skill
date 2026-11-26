@@ -1,0 +1,4 @@
+{
+ "_fixture_note": "PUT /epood/cart/change body {\"_method\":\"put\",\"product\":\"965285\",\"amount\":\"1\"} -> 200 []. Same [] for qty change, weight amounts, remove (no amount or amount 0), unavailable products (silently ignored), over-max (capped at 100)",
+ "response": []
+}

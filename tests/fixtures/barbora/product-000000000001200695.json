@@ -1,0 +1,92 @@
+{
+  "id": "000000000001200695",
+  "shopCode": "T032",
+  "title": "Küpsised šok.tük.Jyväshyvä FAZER 350g",
+  "inFavorites": false,
+  "images": [
+    "https://cdn.barbora.ee/products/9f89fb72-eb00-4409-bcf5-cde1b9530bfb_m.png"
+  ],
+  "imagesOriginal": [
+    "https://cdn.barbora.ee/products/9f89fb72-eb00-4409-bcf5-cde1b9530bfb.png"
+  ],
+  "url": "kupsised-sok-tuk-jyvashyva-fazer-350-g",
+  "categoryPathUrl": "c/WDVT/kauasailivad-toidukaubad/kupsised/magusad-kupsised-ja-vahvlid",
+  "categoryShortId": "WDVT",
+  "categoryId": "00000000-0000-0000-0000-000000000000",
+  "price": 2.99,
+  "promotion": null,
+  "container": null,
+  "expirationDays": null,
+  "productAttributes": [
+    "yellowStar"
+  ],
+  "comparativeUnit": {
+    "type": "kg",
+    "price": 8.54,
+    "priceNet": 8.54,
+    "showNetPrice": true
+  },
+  "unit": {
+    "type": "units",
+    "min": 1.0,
+    "max": 8.0,
+    "step": 1.0,
+    "initialValue": 1.0
+  },
+  "pickingAction": null,
+  "status": "active",
+  "ageLimitation": null,
+  "isAlcohol": false,
+  "inventoryType": "regular",
+  "description": null,
+  "alcoholConcentration": null,
+  "allergens": null,
+  "foodAdditives": null,
+  "ingredients": "NISUJAHU, suhkur, rapsi&#245;li (10%), taimsed rasvad (palmi), NISUt&#228;rklis, kakaomass, KAERAjahu (2,4%), NISUpulber, kakaov&#245;i, kergitusained: (naatriumh&#252;drokarbonaat, ammooniumvesinikkarbonaat), sool. V&#213;IB SISALDADA SARAPUUP&#196;HKLEID, MANDLEID JA MUNA. Šokolaadi v&#228;hemalt 40% kakaod.",
+  "nutrients": {
+    "calories": {
+      "value": 474.0,
+      "gdaPercent": 23.7
+    },
+    "protein": {
+      "value": 6.2,
+      "gdaPercent": 12.4
+    },
+    "carbohydrates": {
+      "value": 68.0,
+      "gdaPercent": 26.2
+    },
+    "sugar": {
+      "value": 26.0,
+      "gdaPercent": 28.9
+    },
+    "fat": {
+      "value": 19.0,
+      "gdaPercent": 27.1
+    },
+    "salt": {
+      "value": 0.87,
+      "gdaPercent": 36.2
+    },
+    "saturatedFat": {
+      "value": 4.9,
+      "gdaPercent": 24.5
+    },
+    "kj": {
+      "value": 1987.0,
+      "gdaPercent": 23.7
+    }
+  },
+  "storageConditions": "Säilitamistemperatuur: alates 5°C kuni 25°C.",
+  "instructionsForUse": null,
+  "package": null,
+  "manufacturer": null,
+  "madeInEuropeanUnion": false,
+  "madeInHomeCountry": false,
+  "countryOfOrigin": "Soome",
+  "netAmount": 350.0,
+  "brand": "FAZER",
+  "supplierContacts": "Via 3L OÜ",
+  "extraInfo": null,
+  "popupText": null
+}

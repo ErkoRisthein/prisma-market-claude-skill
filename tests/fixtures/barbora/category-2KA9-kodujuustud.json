@@ -1,0 +1,302 @@
+{
+  "inventories": [
+    {
+      "id": "000000000000917431",
+      "shopCode": "T032",
+      "title": "Kodujuust ALMA 5%,380g",
+      "inFavorites": false,
+      "image": "https://cdn.barbora.ee/products/3a448a0d-49a7-4d9c-b64d-3161ba7df4d0_s.png",
+      "imagesOriginal": [
+        "https://cdn.barbora.ee/products/3a448a0d-49a7-4d9c-b64d-3161ba7df4d0.png"
+      ],
+      "url": "kodujuust-alma-5-proc-380-g",
+      "categoryPathUrl": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud",
+      "categoryShortId": "2KA9",
+      "categoryId": "00000000-0000-0000-0000-000000000000",
+      "price": 1.85,
+      "promotion": null,
+      "container": null,
+      "expirationDays": null,
+      "productAttributes": [
+        "yellowStar"
+      ],
+      "comparativeUnit": {
+        "type": "kg",
+        "price": 4.87,
+        "priceNet": 4.87,
+        "showNetPrice": true
+      },
+      "unit": {
+        "type": "units",
+        "min": 1.0,
+        "max": 10.0,
+        "step": 1.0,
+        "initialValue": 1.0
+      },
+      "pickingAction": null,
+      "status": "active",
+      "ageLimitation": null,
+      "isAlcohol": false,
+      "inventoryType": "regular",
+      "popupText": null,
+      "brand": "ALMA"
+    },
+    {
+      "id": "000000000000276889",
+      "shopCode": "T032",
+      "title": "Kodujuust ALMA murakamoosiga, 200g",
+      "inFavorites": false,
+      "image": "https://cdn.barbora.ee/products/18163126-57c9-4192-bdcb-419fba23d09f_s.png",
+      "imagesOriginal": [
+        "https://cdn.barbora.ee/products/18163126-57c9-4192-bdcb-419fba23d09f.png"
+      ],
+      "url": "kodujuust-alma-murakamoosiga-200-g",
+      "categoryPathUrl": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud",
+      "categoryShortId": "2KA9",
+      "categoryId": "00000000-0000-0000-0000-000000000000",
+      "price": 1.59,
+      "promotion": {
+        "oldPrice": 1.99,
+        "oldComparativeRateGross": 9.95,
+        "oldComparativeRateNet": 9.95,
+        "percentage": 20,
+        "discountType": "loyaltyPrice",
+        "id": "3802806",
+        "type": "Discount",
+        "loyaltyCardRequired": true,
+        "mixAndMatch": false,
+        "validFrom": null,
+        "validTo": null
+      },
+      "container": null,
+      "expirationDays": null,
+      "productAttributes": [
+        "promoLabel",
+        "promoPrice"
+      ],
+      "comparativeUnit": {
+        "type": "kg",
+        "price": 7.95,
+        "priceNet": 7.95,
+        "showNetPrice": true
+      },
+      "unit": {
+        "type": "units",
+        "min": 1.0,
+        "max": 10.0,
+        "step": 1.0,
+        "initialValue": 1.0
+      },
+      "pickingAction": null,
+      "status": "active",
+      "ageLimitation": null,
+      "isAlcohol": false,
+      "inventoryType": "regular",
+      "popupText": null,
+      "brand": "ALMA"
+    },
+    {
+      "id": "000000000001211765",
+      "shopCode": "T032",
+      "title": "Kodujuust ALMA 5%, 500g",
+      "inFavorites": false,
+      "image": "https://cdn.barbora.ee/products/bea986a2-ce76-490d-a0ae-b8d762493974_s.png",
+      "imagesOriginal": [
+        "https://cdn.barbora.ee/products/bea986a2-ce76-490d-a0ae-b8d762493974.png"
+      ],
+      "url": "kodujuust-alma-5-proc-500-g",
+      "categoryPathUrl": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud",
+      "categoryShortId": "2KA9",
+      "categoryId": "00000000-0000-0000-0000-000000000000",
+      "price": 2.79,
+      "promotion": null,
+      "container": null,
+      "expirationDays": null,
+      "productAttributes": [],
+      "comparativeUnit": {
+        "type": "kg",
+        "price": 5.58,
+        "priceNet": 5.58,
+        "showNetPrice": true
+      },
+      "unit": {
+        "type": "units",
+        "min": 1.0,
+        "max": 10.0,
+        "step": 1.0,
+        "initialValue": 1.0
+      },
+      "pickingAction": null,
+      "status": "active",
+      "ageLimitation": null,
+      "isAlcohol": false,
+      "inventoryType": "regular",
+      "popupText": null,
+      "brand": "ALMA"
+    },
+    {
+      "id": "000000000001188197",
+      "shopCode": "T032",
+      "title": " Kodujuust ALMA hapukoorega, 380g",
+      "inFavorites": false,
+      "image": "https://cdn.barbora.ee/products/8fa3adb6-317a-4fe4-a9a9-c7ead4c9eee3_s.png",
+      "imagesOriginal": [
+        "https://cdn.barbora.ee/products/8fa3adb6-317a-4fe4-a9a9-c7ead4c9eee3.png"
+      ],
+      "url": "kodujuust-alma-hapukoorega-380-g",
+      "categoryPathUrl": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud",
+      "categoryShortId": "2KA9",
+      "categoryId": "00000000-0000-0000-0000-000000000000",
+      "price": 1.85,
+      "promotion": null,
+      "container": null,
+      "expirationDays": null,
+      "productAttributes": [
+        "yellowStar"
+      ],
+      "comparativeUnit": {
+        "type": "kg",
+        "price": 4.87,
+        "priceNet": 4.87,
+        "showNetPrice": true
+      },
+      "unit": {
+        "type": "units",
+        "min": 1.0,
+        "max": 10.0,
+        "step": 1.0,
+        "initialValue": 1.0
+      },
+      "pickingAction": null,
+      "status": "active",
+      "ageLimitation": null,
+      "isAlcohol": false,
+      "inventoryType": "regular",
+      "popupText": null,
+      "brand": "ALMA"
+    },
+    {
+      "id": "000000000001126360",
+      "shopCode": "T032",
+      "title": "Kodujuust OTTO klassikaline, 330g",
+      "inFavorites": false,
+      "image": "https://cdn.barbora.ee/products/7710ee12-41ba-4ad3-adbd-001c6f907eec_s.png",
+      "imagesOriginal": [
+        "https://cdn.barbora.ee/products/7710ee12-41ba-4ad3-adbd-001c6f907eec.png"
+      ],
+      "url": "kodujuust-otto-klassikaline-330-g",
+      "categoryPathUrl": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud",
+      "categoryShortId": "2KA9",
+      "categoryId": "00000000-0000-0000-0000-000000000000",
+      "price": 1.85,
+      "promotion": null,
+      "container": null,
+      "expirationDays": null,
+      "productAttributes": [],
+      "comparativeUnit": {
+        "type": "kg",
+        "price": 5.61,
+        "priceNet": 5.61,
+        "showNetPrice": true
+      },
+      "unit": {
+        "type": "units",
+        "min": 1.0,
+        "max": 10.0,
+        "step": 1.0,
+        "initialValue": 1.0
+      },
+      "pickingAction": null,
+      "status": "active",
+      "ageLimitation": null,
+      "isAlcohol": false,
+      "inventoryType": "regular",
+      "popupText": null,
+      "brand": "PIIMAMEISTER OTTO"
+    }
+  ],
+  "offset": 0,
+  "limit": 60,
+  "count": 22,
+  "orderingOptions": [
+    "brand",
+    "priceAsc",
+    "priceDesc",
+    "comparativePriceAsc",
+    "comparativePriceDesc"
+  ],
+  "discountFilter": [
+    "offer",
+    "regularPrice",
+    "loyalty"
+  ],
+  "countryFilter": [
+    {
+      "id": "EE",
+      "value": "Eesti",
+      "count": 18
+    },
+    {
+      "id": "GR",
+      "value": "Kreeka",
+      "count": 1
+    },
+    {
+      "id": "PL",
+      "value": "Poola",
+      "count": 3
+    }
+  ],
+  "brandFilter": [
+    {
+      "id": "ALMA",
+      "value": "ALMA",
+      "count": 7
+    },
+    {
+      "id": "FARM MILK",
+      "value": "FARM MILK",
+      "count": 1
+    },
+    {
+      "id": "FARMI",
+      "value": "FARMI",
+      "count": 2
+    },
+    {
+      "id": "PIIMAMEISTER OTTO",
+      "value": "PIIMAMEISTER OTTO",
+      "count": 6
+    },
+    {
+      "id": "TERE",
+      "value": "TERE",
+      "count": 4
+    },
+    {
+      "id": "WELL DONE",
+      "value": "WELL DONE",
+      "count": 2
+    }
+  ],
+  "attributeFilter": [],
+  "categoryMetadata": {
+    "type": "standard",
+    "url": "c/2KA9/piimatooted-ja-munad/kohupiimatooted/kodujuustud",
+    "displayNames": [
+      {
+        "name": "Kodujuustud",
+        "language": "et"
+      },
+      {
+        "name": "Зернистый творог",
+        "language": "ru"
+      },
+      {
+        "name": "Cottage cheese",
+        "language": "en"
+      }
+    ]
+  },
+  "resultId": "5f974438-5f84-4b23-b33a-d5738a9c0d3d"
+}
