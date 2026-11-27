@@ -85,7 +85,7 @@ class BarboraStore(Store):
     id = "barbora"
     name = "Barbora"
     home_url = BASE
-    notes = ["Minimum order 19.99 EUR", "Packaging fee 1.69-4.99 EUR by basket size",
+    notes = ["Minimum order 19.99 EUR", "Delivery 2.99 EUR, free from 69.99 EUR", "Packaging fee 1.69-4.99 EUR by basket size",
              "Small-cart fee 1.49 EUR under 34.99 EUR", "Many promo prices need the AITÄH loyalty card"]
     http_headers = {"Accept": "application/json", "Origin": BASE, "Referer": f"{BASE}/"}
     browser_login = BrowserLogin(

@@ -130,7 +130,7 @@ class SelverStore(Store):
     id = "selver"
     name = "Selver"
     home_url = BASE
-    notes = ["Bag fee 0.50 EUR (paper or plastic)", "Courier 4.90-5.90 EUR per slot, pickup points free"]
+    notes = ["Bag fee 0.50 EUR (paper or plastic)", "Courier 4.90-5.90 EUR per slot (no free-delivery threshold), pickup points free"]
     browser_login = BrowserLogin(
         url=f"{BASE}/",
         logged_in_js="localStorage.getItem('shop/user/current-token')",

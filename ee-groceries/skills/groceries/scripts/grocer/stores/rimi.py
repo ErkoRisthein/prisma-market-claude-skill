@@ -47,8 +47,8 @@ class RimiStore(Store):
     id = "rimi"
     name = "Rimi"
     home_url = f"{EPOOD}/ee"
-    notes = ["Minimum order 20.00 EUR", "Packing fee 3.99 EUR once over the minimum",
-             "Home delivery free from 69.99 EUR; pickup free", "Rimi card (loyalty) prices shown as loyalty_price"]
+    notes = ["Minimum order 20.00 EUR", "Packing fee grows with the basket (1.19 EUR at 44 EUR, 3.99 EUR at 268 EUR seen)",
+             "Home delivery 4.99 EUR, free from 69.99 EUR; express in 55 min 2.99 EUR extra; pickup free", "Rimi card (loyalty) prices shown as loyalty_price"]
     http_headers = {"Accept-Language": "et-EE,et;q=0.9"}
     browser_login = BrowserLogin(
         url=f"{EPOOD}/account/login",
