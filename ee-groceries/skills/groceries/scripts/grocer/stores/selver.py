@@ -29,6 +29,7 @@ KLEVU_URL = "https://eucs3v2.ksearchnet.com/cs/v2/search"
 KLEVU_KEY = "klevu-14410928010151845"   # public, client-side key used by selver.ee itself
 ROOT_CATEGORY_ID = 3                    # "e-Selver"
 IMAGE_SIZE = 800
+BASE_CUSTOMER_GROUP = 1                 # logged in, no personal discount
 KLEVU_SORT = {"relevance": "RELEVANCE", "price": "PRICE_ASC", "price-desc": "PRICE_DESC", "unit-price": "RELEVANCE"}
 PRODUCT_FIELDS = [
     "sku", "name", "final_price_incl_tax", "price_incl_tax", "original_price_incl_tax", "prices", "unit_price",
@@ -50,28 +51,28 @@ def _brand_from_name(name: str) -> str | None:
     return None
 
 
-def _group_prices(raw: dict) -> tuple[float | None, float | None, float | None]:
-    """(price, regular price, Partnerkaart price) from the per-customer-group price list.
+def _group_prices(raw: dict, group: int = BASE_CUSTOMER_GROUP) -> tuple[float | None, float | None, float | None]:
+    """(price, regular price, this customer's own lower price) from the per-customer-group price list.
 
-    Group 0 is the anonymous shopper. Logged-in e-Selver customers (group 1 and up) all hold a
-    Partnerkaart, so a lower price there is the card price. The catalogue proxy blanks the
-    computed *_incl_tax fields when `_source` limits the fields, so this list is the source of truth.
+    Group 0 is the anonymous shopper, group 1 the basic logged-in customer. Selver also gives some
+    groups personal discounts, so only the customer's own group says what they will pay. The catalogue
+    proxy blanks the computed *_incl_tax fields when `_source` limits the fields, so this list is the
+    source of truth.
     """
-    rows = raw.get("prices") or []
-    guest = next((r for r in rows if (r.get("customer_group_id") or 0) == 0), None)
-    price = guest.get("final_price") if guest else None
-    regular = guest.get("original_price") if guest else None
-    card = [r.get("final_price") for r in rows if (r.get("customer_group_id") or 0) >= 1 and r.get("final_price")]
-    loyalty = min(card) if card else None
+    rows = {r.get("customer_group_id") or 0: r for r in raw.get("prices") or []}
+    guest = rows.get(0) or {}
+    price, regular = guest.get("final_price"), guest.get("original_price")
+    loyalty = (rows.get(group) or {}).get("final_price")
     if loyalty is not None and (price is None or loyalty >= price - 0.001):
         loyalty = None
     return price, regular, loyalty
 
 
-def build_product(raw: dict | None, klevu: dict | None = None, stock: dict | None = None) -> Product:
+def build_product(raw: dict | None, klevu: dict | None = None, stock: dict | None = None,
+                  group: int = BASE_CUSTOMER_GROUP) -> Product:
     raw, klevu = raw or {}, klevu or {}
     name = raw.get("name") or klevu.get("name") or ""
-    group_price, group_regular, loyalty = _group_prices(raw)
+    group_price, group_regular, loyalty = _group_prices(raw, group)
     price = group_price or raw.get("final_price_incl_tax") or raw.get("price_incl_tax") or parse_number(klevu.get("salePrice"))
     price = round(price, 2) if price is not None else None
     regular = group_regular or raw.get("original_price_incl_tax") or parse_number(klevu.get("price"))
@@ -173,6 +174,7 @@ class SelverStore(Store):
             me = self._api("GET", "/api/user/me", params={"token": token}, allow_error=True) if token else None
             if not isinstance(me, dict) or "code" in me:
                 return {"store": self.id, "logged_in": False, "note": "session expired; run `groceries auth selver login`"}
+        self._remember_group(me)
         exp = _jwt_expiry(self.state.get("token"))
         return {"store": self.id, "logged_in": True, "name": f"{me.get('firstname', '')} {me.get('lastname', '')}".strip(),
                 "expires": datetime.fromtimestamp(exp, timezone.utc).isoformat() if exp else None}
@@ -185,13 +187,31 @@ class SelverStore(Store):
     def after_login(self):
         """Use the customer's own cart, the one selver.ee shows when logged in."""
         token = self.state.get("token")
+        self.state.delete("customer_group")
         if token:
             cart = self._api("POST", "/api/cart/create", params={"token": token})
             if cart:
                 self.state.update(cart=str(cart))
 
     def _me(self) -> dict:
-        return self._api("GET", "/api/user/me", params={"token": self._user_token()})
+        me = self._api("GET", "/api/user/me", params={"token": self._user_token()})
+        self._remember_group(me)
+        return me
+
+    def _remember_group(self, me: dict) -> None:
+        if me.get("group_id") is not None:
+            self.state.update(customer_group=int(me["group_id"]))
+
+    def _customer_group(self) -> int:
+        """Whose prices to report: the account's group, looked up once and refreshed by every /user/me call."""
+        if not self._user_token():
+            return BASE_CUSTOMER_GROUP
+        if self.state.get("customer_group") is None:
+            try:
+                self._me()
+            except (HttpError, StoreError):
+                pass   # prices are still useful without the personal discount
+        return self.state.get("customer_group") or BASE_CUSTOMER_GROUP
 
     # -- HTTP helpers -----------------------------------------------------------
 
@@ -251,7 +271,8 @@ class SelverStore(Store):
     def _with_stock(self, raws: list[dict], klevu: dict | None = None) -> list[Product]:
         stock = self._stock([r["sku"] for r in raws])
         klevu = klevu or {}
-        return [build_product(r, klevu.get(r["sku"]), stock.get((r.get("stock") or {}).get("product_id"))) for r in raws]
+        group = self._customer_group()
+        return [build_product(r, klevu.get(r["sku"]), stock.get((r.get("stock") or {}).get("product_id")), group) for r in raws]
 
     def search(self, query, limit=10, offset=0, sort="relevance"):
         try:
@@ -273,11 +294,12 @@ class SelverStore(Store):
                 stock = stock_future.result()
             if not stock and raws:
                 stock = self._stock([s for s in skus if s in raws])
+            group = self._customer_group()
             products = []
             for rec in records:
                 raw = raws.get(rec["sku"])
                 pid = ((raw or {}).get("stock") or {}).get("product_id")
-                products.append(build_product(raw, rec, stock.get(pid)))
+                products.append(build_product(raw, rec, stock.get(pid), group))
         if sort == "unit-price":
             products.sort(key=lambda p: (p.unit_price is None, p.unit_price or 0))
         return SearchResult(store=self.id, query=query, total=total, products=products, offset=offset)

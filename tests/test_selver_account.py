@@ -59,9 +59,47 @@ class SelverAuthTest(unittest.TestCase):
         self.assertEqual(create.query["token"], TOKENS["valid"])
 
 
+class SelverAccountPriceTest(unittest.TestCase):
+    """T000001325 costs 4.69; group 4 gets 4.22, group 21 gets 4.46, group 18 no discount."""
+
+    def prices(self, group=None, logged_in=True, state=None):
+        t = FakeTransport().on("POST", ES_PRODUCT, fixture="selver/es-hydrate.json").on("GET", STOCK, fixture="selver/stock-list.json")
+        if group is not None:
+            t.on("GET", r"/api/user/me", respond({"code": 200, "result": {"id": 1, "group_id": group}}))
+        store = make_store(t, state={"token": TOKENS["valid"], **(state or {})} if logged_in else None)
+        p = {p.id: p for p in store.products(["T000001325"])}["T000001325"]
+        return p.price, p.loyalty_price, t
+
+    def test_the_accounts_own_group_decides_the_discount(self):
+        self.assertEqual(self.prices(4)[:2], (4.69, 4.22))
+        self.assertEqual(self.prices(21)[:2], (4.69, 4.46))
+
+    def test_other_groups_discounts_are_not_promised(self):
+        self.assertEqual(self.prices(18)[:2], (4.69, None))
+        self.assertEqual(self.prices(logged_in=False)[:2], (4.69, None))
+
+    def test_a_known_group_is_not_looked_up_again(self):
+        price, loyalty, t = self.prices(state={"customer_group": 4})
+        self.assertEqual((price, loyalty), (4.69, 4.22))
+        self.assertEqual(t.requests_to("/api/user/me"), [])
+
+    def test_a_failed_lookup_still_gives_prices(self):
+        t = (FakeTransport().on("POST", ES_PRODUCT, fixture="selver/es-hydrate.json").on("GET", STOCK, fixture="selver/stock-list.json")
+             .on("GET", r"/api/user/me", respond({"code": 500, "result": "error"})))
+        p = make_store(t, state={"token": TOKENS["valid"]}).products(["T000001325"])[0]
+        self.assertIsNotNone(p.price)
+
+    def test_status_updates_a_changed_group(self):
+        t = FakeTransport().on("GET", r"/api/user/me", fixture="selver/user-me.json")
+        store = make_store(t, state={"token": TOKENS["valid"], "customer_group": 21})
+        store.auth_status()
+        self.assertEqual(store.state.get("customer_group"), 4)
+
+
 class SelverFavoritesTest(unittest.TestCase):
     def routes(self):
         return (FakeTransport().on("GET", r"/api/ext/vsf-api-multi-wishlist/wishlists", fixture="selver/wishlists.json")
+                .on("GET", r"/api/user/me", fixture="selver/user-me.json")
                 .on("POST", ES_PRODUCT, fixture="selver/es-hydrate.json").on("GET", STOCK, fixture="selver/stock-list.json"))
 
     def test_favorites_need_login(self):
