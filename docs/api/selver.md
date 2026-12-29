@@ -9,7 +9,7 @@ Chrome (read-only). Labels: **VERIFIED** (called), **FROM-JS** (seen in the site
 |---|---|
 | `POST https://eucs3v2.ksearchnet.com/cs/v2/search` | Klevu, the site's search box. Body `{context:{apiKeys:["klevu-14410928010151845"]}, recordQueries:[{id, typeOfRequest:"SEARCH", settings:{query:{term}, limit, offset, sort: RELEVANCE\|PRICE_ASC\|PRICE_DESC, typeOfRecords:["KLEVU_PRODUCT"]}}]}`. Gives ranking, `sku`, `salePrice`, `inStock`, total. |
 | `POST /api/catalog/vue_storefront_catalog_et/product/_search` | Elasticsearch proxy. Body `{query, size, from, _source:[fields]}`. Full records: `product_main_ean`, `product_nutr_*` (energy "393.3kJ/94kcal", proteins, carbohydrates, sugars, fats, fats_acids, salt per 100 g), `product_ingrediens` (allergens in `<bold>`), `product_allergens`, `product_volume`, `product_weight_step` ("0.30"), `unit_price`, `image`, `url_path`, `category[]`, `stock.product_id`, `prices[]`. |
-| ↳ gotcha | With `_source` the proxy **blanks** `final_price_incl_tax`/`price_incl_tax`. `prices[]` is the truth: group 0 = guest price (`final_price`, `original_price`), groups ≥1 = logged-in customers, who all hold Partnerkaart (lower price there = card price). |
+| ↳ gotcha | With `_source` the proxy **blanks** `final_price_incl_tax`/`price_incl_tax`. `prices[]` is the truth: group 0 = guest price (`final_price`, `original_price`), group 1 = basic logged-in customer. Higher groups can have personal discounts (often 10%), and which groups get them changes over time. Only the account's own `group_id` from `/api/user/me` says what it pays; never take the lowest price of all groups. |
 | `GET .../product/_search?q=…` | query-string search, poor ranking; fallback when Klevu is down |
 | `POST .../category/_search` | categories: `id, name, parent_id, url_path, slug, product_count, children_count, include_in_menu`; root "e-Selver" id 3. Products of a category: product query with `terms category_ids`, `status 1`, `visibility [2,3,4]`. |
 | `GET /api/stock/list?skus=A,B` | live stock keyed by `product_id`; literal commas; one unknown SKU fails the call |
@@ -50,10 +50,19 @@ Query on every call: `token=<customer token or guest cart token>&cartId=<cart>`.
 - `GET /api/user/me` → profile + `addresses[]` (`default_shipping`).
 - `GET /api/user/order-history?pageSize&currentPage` → Magento orders (`entity_id, increment_id, status, created_at, grand_total, items[]`).
 - Favorites: `GET /api/ext/vsf-api-multi-wishlist/wishlists` → `{wishlists:[{id, name, products:[{id, product:{sku,name}}]}], productSkus}`; add `POST …/wishlists/products/add {wishlistId, wishlistItems:[{sku, quantity:1}]}`; remove `POST …/wishlists/products/remove {wishlistId:Number, wishlistItemsId:[itemId]}` (FROM-JS).
+- After the SSO the site may stop at `/partnerkaart-auth/confirm` ("Palun kinnita oma andmed!": name, phone, e-mail, address). No token is stored until the customer submits that page.
+- A token found in localStorage can be long expired: check `exp` or `/api/user/me` before treating the browser as logged in.
+- With a customer token the shop uses the account's active cart whatever `cartId` says, also after an order has closed the old one.
 - After login the site calls `POST /api/ext/tkg-sales/cart/merge` (guest → customer cart).
 
 ## Order and payment (FROM-JS, not yet called)
 
 - `POST /api/order?token=` with the VSF order `{user_id, cart_id, products, addressInformation:{billingAddress, shippingAddress, shipping_method_code, shipping_carrier_code, payment_method_code, payment_method_additional}}`.
 - MakeCommerce: `POST /api/ext/makecommerce/createOrderTransaction?token&cartId` → bank / card redirect.
+- Browser flow, VERIFIED with a real order (the two calls above were not captured):
+  - The site keeps its own copy of the cart in localStorage (`shop/cart/*`) and does not notice API changes. Remove those keys, load `/cart` and wait for the lines, then open `/checkout`; going straight there redirects away.
+  - `#shipping`: the slot reserved over the API lasts 45 minutes. Until a slot is picked on the page, the shown total counts delivery twice.
+  - `#payment`: bonus points (`#checkout-bonus-points-0`) become a `bonus_points` segment in the totals. Terms: `#cb-agreement-1`. The payment buttons are hidden until `#p_method_makecommerce` is chosen; they include Visa, MasterCard, Apple Pay, Google Pay, Wise, Revolut and the Estonian banks.
+  - Clicking a payment button **creates the order** (status `pending`) and opens `payment.maksekeskus.ee`. Do not click twice.
+  - Paid: the browser returns to `/cart/maksekeskus/success` and the status becomes `orderpick_waiting`, later `complete`. The number on the payment page has extra digits after the order number.
 - The adapter prepares everything up to payment over the API and hands the payment step to the browser (`/checkout`); capture a real order to move the last step to the API.

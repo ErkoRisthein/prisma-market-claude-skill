@@ -34,7 +34,8 @@ groceries search "kanafilee" --full                  # adds nutrition (Selver), 
 ```
 
 - `--sort relevance|price|price-desc|unit-price`, `-n` limit, `--offset` paging.
-- Results: id, name, price, `loyalty_price` (Partnerkaart / AITÄH / Rimi card), `unit_price` + `unit`
+- Results: id, name, price, `loyalty_price` (Partnerkaart / AITÄH / Rimi card; at Selver the logged-in
+  account's own price, so log in before estimating a total), `unit_price` + `unit`
   (€/kg, €/l, €/tk), `pack_size`, `ean` (Selver), `brand`; `in_stock: false` and weight rules
   (`sold_by_weight`, `qty_step`) only when they matter.
 - Present a table with name, price and unit price so the user can choose. Use Estonian search terms
